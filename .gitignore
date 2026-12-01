@@ -1,0 +1,8 @@
+roms/
+bios/
+saves/
+backup_pre_update/
+*.zip
+*.7z
+*.rar
+*.log
